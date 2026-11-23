@@ -1,7 +1,7 @@
 {
   "format": "grimstat-event-results",
   "version": 1,
-  "generatedAt": "2026-11-16T13:10:22.729Z",
+  "generatedAt": "2026-11-23T15:07:54.421Z",
   "events": [
     {
       "slug": "03019df70c1924b0cc",
@@ -3781,7 +3781,11 @@
         },
         {
           "faction": "Black Templars",
-          "detachments": [],
+          "detachments": [
+            "Terminator Storm Force",
+            "Assault Brethren",
+            "Marshal's Household"
+          ],
           "disposition": "Take and Hold",
           "wins": 4,
           "losses": 1,
@@ -3789,7 +3793,9 @@
         },
         {
           "faction": "Chaos Space Marines",
-          "detachments": [],
+          "detachments": [
+            "Huron's Marauders"
+          ],
           "disposition": "Purge the Foe",
           "wins": 3,
           "losses": 2,
@@ -4006,7 +4012,9 @@
         },
         {
           "faction": "Emperor's Children",
-          "detachments": [],
+          "detachments": [
+            "Coterie of the Conceited"
+          ],
           "disposition": "Priority Assets",
           "wins": 2,
           "losses": 1,
@@ -4014,7 +4022,12 @@
         },
         {
           "faction": "Space Marines",
-          "detachments": [],
+          "detachments": [
+            "Gravis Siege Force",
+            "Devastator Brethren",
+            "Ironstorm Spearhead"
+          ],
+          "disposition": "Purge the Foe",
           "wins": 2,
           "losses": 1,
           "draws": 0
@@ -23383,7 +23396,10 @@
         },
         {
           "faction": "Astra Militarum",
-          "detachments": [],
+          "detachments": [
+            "Combined Arms",
+            "Abhuman Auxiliaries"
+          ],
           "disposition": "Take and Hold",
           "wins": 2,
           "losses": 1,
@@ -23391,7 +23407,10 @@
         },
         {
           "faction": "Imperial Knights",
-          "detachments": [],
+          "detachments": [
+            "Valourstrike Lance",
+            "Dominus Foebreakers"
+          ],
           "disposition": "Purge the Foe",
           "wins": 2,
           "losses": 1,
@@ -27497,7 +27516,10 @@
         },
         {
           "faction": "Grey Knights",
-          "detachments": [],
+          "detachments": [
+            "Fires of Purgation",
+            "Brotherhood Strike"
+          ],
           "disposition": "Purge the Foe",
           "wins": 2,
           "losses": 1,
@@ -31688,7 +31710,10 @@
         },
         {
           "faction": "Aeldari",
-          "detachments": [],
+          "detachments": [
+            "Guardian Battlehost",
+            "Armoured Warhost"
+          ],
           "disposition": "Reconnaissance",
           "wins": 2,
           "losses": 0,
@@ -31696,7 +31721,10 @@
         },
         {
           "faction": "Dark Angels",
-          "detachments": [],
+          "detachments": [
+            "Gauntlet Task Force",
+            "Wrath of the Rock"
+          ],
           "disposition": "Take and Hold",
           "wins": 2,
           "losses": 1,
@@ -51995,7 +52023,10 @@
         },
         {
           "faction": "Tyranids",
-          "detachments": [],
+          "detachments": [
+            "Ambush Predators",
+            "Vanguard Onslaught"
+          ],
           "disposition": "Reconnaissance",
           "wins": 2,
           "losses": 1,
@@ -52650,7 +52681,10 @@
         },
         {
           "faction": "Tyranids",
-          "detachments": [],
+          "detachments": [
+            "Talons of the Norn Queen",
+            "Assimilation Swarm"
+          ],
           "disposition": "Take and Hold",
           "wins": 2,
           "losses": 1,
@@ -73551,7 +73585,10 @@
         },
         {
           "faction": "Genestealer Cult",
-          "detachments": [],
+          "detachments": [
+            "Biosanctic Broodsurge",
+            "Xenocult Masses"
+          ],
           "disposition": "Reconnaissance",
           "wins": 2,
           "losses": 1,
@@ -73559,7 +73596,11 @@
         },
         {
           "faction": "Blood Angels",
-          "detachments": [],
+          "detachments": [
+            "Ironclad Champions",
+            "Assault Brethren",
+            "Tacticus Attack Force"
+          ],
           "disposition": "Priority Assets",
           "wins": 2,
           "losses": 1,
@@ -74535,7 +74576,9 @@
         },
         {
           "faction": "Chaos Space Marines",
-          "detachments": [],
+          "detachments": [
+            "Pactbound Zealots"
+          ],
           "disposition": "Disruption",
           "wins": 2,
           "losses": 1,
@@ -92294,7 +92337,11 @@
         },
         {
           "faction": "Orks",
-          "detachments": [],
+          "detachments": [
+            "Taktikal Brigade",
+            "Wreckas",
+            "Green Tide"
+          ],
           "disposition": "Take and Hold",
           "wins": 2,
           "losses": 1,
@@ -125577,7 +125624,9 @@
         },
         {
           "faction": "Necrons",
-          "detachments": [],
+          "detachments": [
+            "Starshatter Arsenal"
+          ],
           "disposition": "Priority Assets",
           "wins": 2,
           "losses": 1,
