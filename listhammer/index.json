@@ -1,7 +1,7 @@
 {
   "format": "grimstat-corpus",
   "version": 1,
-  "generatedAt": "2026-11-23T15:07:54.421Z",
+  "generatedAt": "2026-12-02T23:58:00.848Z",
   "source": {
     "id": "listhammer",
     "name": "Listhammer",
@@ -13,8 +13,8 @@
     {
       "name": "lists-2026-11.json",
       "month": "2026-11",
-      "lists": 1503,
-      "tournaments": 594
+      "lists": 1775,
+      "tournaments": 736
     },
     {
       "name": "lists-2026-10.json",
@@ -48,6 +48,1142 @@
     }
   ],
   "tournaments": [
+    {
+      "slug": "14c0ce53532bd07c0d",
+      "name": "Loaded Dice 40K November RTT",
+      "date": "2026-11-29",
+      "url": "https://listhammer.info/events/14c0ce53532bd07c0d",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "1b6b0e80133bc66998",
+      "name": "Torneo Noviembre 40k en 2d6 Store",
+      "date": "2026-11-29",
+      "url": "https://listhammer.info/events/1b6b0e80133bc66998",
+      "lists": 4,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "276c146e8cf2a00422",
+      "name": "Saltire Winter RTT",
+      "date": "2026-11-29",
+      "url": "https://listhammer.info/events/276c146e8cf2a00422",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "287bd8f57fe9c42531",
+      "name": "Torneo di Novembre Warhammer40k",
+      "date": "2026-11-29",
+      "url": "https://listhammer.info/events/287bd8f57fe9c42531",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "2ed3062612714e5feb",
+      "name": "Windy City November 40K RT",
+      "date": "2026-11-29",
+      "url": "https://listhammer.info/events/2ed3062612714e5feb",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "2f91a98be8d9c8f023",
+      "name": "South Coast 40K November RTT “The Great White”",
+      "date": "2026-11-29",
+      "url": "https://listhammer.info/events/2f91a98be8d9c8f023",
+      "lists": 4,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "346ee81dc736562dbe",
+      "name": "Ludus Hammer XVI - singolo",
+      "date": "2026-11-29",
+      "url": "https://listhammer.info/events/346ee81dc736562dbe",
+      "lists": 3,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "3c74e89980ee8d967a",
+      "name": "Sabre's Post-Thanksgiving 40k RTT - MORE ROOM!",
+      "date": "2026-11-29",
+      "url": "https://listhammer.info/events/3c74e89980ee8d967a",
+      "lists": 3,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "467c872ca61471335f",
+      "name": "MAD 40k 11th Edition RTT 11.29.2026",
+      "date": "2026-11-29",
+      "url": "https://listhammer.info/events/467c872ca61471335f",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "4a6289f27d91f7ec8b",
+      "name": "Joute Hivernale de la Duchesse",
+      "date": "2026-11-29",
+      "url": "https://listhammer.info/events/4a6289f27d91f7ec8b",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "4bf674ebe5b7fc32a6",
+      "name": "Chaos Reigns in Texarkana RTT",
+      "date": "2026-11-29",
+      "url": "https://listhammer.info/events/4bf674ebe5b7fc32a6",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "4dd050c859fc2c1228",
+      "name": "Small Arms 40k RTT Nov 29th",
+      "date": "2026-11-29",
+      "url": "https://listhammer.info/events/4dd050c859fc2c1228",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "54d1a24ef35e24b5f6",
+      "name": "WARPATH",
+      "date": "2026-11-29",
+      "url": "https://listhammer.info/events/54d1a24ef35e24b5f6",
+      "lists": 3,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "570bfae3825597e36e",
+      "name": "Great Stories 40k November Tournament",
+      "date": "2026-11-29",
+      "url": "https://listhammer.info/events/570bfae3825597e36e",
+      "lists": 3,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "60e2c5698451e90f78",
+      "name": "Crimson Lion November 40k RTT",
+      "date": "2026-11-29",
+      "url": "https://listhammer.info/events/60e2c5698451e90f78",
+      "lists": 3,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "63cf5a14d012af5acf",
+      "name": "GDBL end of season RTT",
+      "date": "2026-11-29",
+      "url": "https://listhammer.info/events/63cf5a14d012af5acf",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "649d3a38ec8102ac2d",
+      "name": "FFS Tryhards Annual Inaugural Champions of Champions Championship Christmas Trophy Cup",
+      "date": "2026-11-29",
+      "url": "https://listhammer.info/events/649d3a38ec8102ac2d",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "84d9bda4eb7fe6010b",
+      "name": "Funda GFT - Xmas Edition",
+      "date": "2026-11-29",
+      "url": "https://listhammer.info/events/84d9bda4eb7fe6010b",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "8f44ddf06b9348a530",
+      "name": "Duo de Guerra - LUDUS GAME STORE",
+      "date": "2026-11-29",
+      "url": "https://listhammer.info/events/8f44ddf06b9348a530",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "a705f002618b40fa34",
+      "name": "Terni torneo a singolo 11th",
+      "date": "2026-11-29",
+      "url": "https://listhammer.info/events/a705f002618b40fa34",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "b1de7291ed01738fac",
+      "name": "Fantaverso  2nd Warhammer 40k tournament 2026",
+      "date": "2026-11-29",
+      "url": "https://listhammer.info/events/b1de7291ed01738fac",
+      "lists": 3,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "b2e7941472b6366da1",
+      "name": "Monthly Fantasy Forged 40k RTT - November 29th, 2026",
+      "date": "2026-11-29",
+      "url": "https://listhammer.info/events/b2e7941472b6366da1",
+      "lists": 3,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "b38f2131cbc519a811",
+      "name": "Warp En Provence #03",
+      "date": "2026-11-29",
+      "url": "",
+      "lists": 0,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "c5f12f5c3f49a0104a",
+      "name": "SBAGLIANDO SI SBAGLIA",
+      "date": "2026-11-29",
+      "url": "https://listhammer.info/events/c5f12f5c3f49a0104a",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "c80f96ec0d16abb544",
+      "name": "Weymouth Battleground Games & Hobbies 40k 2k Singles",
+      "date": "2026-11-29",
+      "url": "https://listhammer.info/events/c80f96ec0d16abb544",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "cc435ea06a6aa438bd",
+      "name": "Deep Dive November RTT",
+      "date": "2026-11-29",
+      "url": "https://listhammer.info/events/cc435ea06a6aa438bd",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "d6922fa6eda349257b",
+      "name": "November RTT",
+      "date": "2026-11-29",
+      "url": "https://listhammer.info/events/d6922fa6eda349257b",
+      "lists": 3,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "e23cd5805626a5c97c",
+      "name": "Ordo Würfelsturm III",
+      "date": "2026-11-29",
+      "url": "https://listhammer.info/events/e23cd5805626a5c97c",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "e3969a05882aaadaac",
+      "name": "Castle of Games 12",
+      "date": "2026-11-29",
+      "url": "https://listhammer.info/events/e3969a05882aaadaac",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "e46d6f739984bb496e",
+      "name": "Richmond Reroll's November 40K RTT",
+      "date": "2026-11-29",
+      "url": "https://listhammer.info/events/e46d6f739984bb496e",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "e7263d028851bba5a8",
+      "name": "Turkey Bowl Tournament",
+      "date": "2026-11-29",
+      "url": "https://listhammer.info/events/e7263d028851bba5a8",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "ebeaa98a100d3a4d34",
+      "name": "Nov - Warhammer 40K RTT",
+      "date": "2026-11-29",
+      "url": "https://listhammer.info/events/ebeaa98a100d3a4d34",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "ed1df67fbea302bd86",
+      "name": "The Gauntlet",
+      "date": "2026-11-29",
+      "url": "https://listhammer.info/events/ed1df67fbea302bd86",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "f182f2666baf203977",
+      "name": "29TH November 3round RTT",
+      "date": "2026-11-29",
+      "url": "https://listhammer.info/events/f182f2666baf203977",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "f9bcca4cb06aeed69d",
+      "name": "Blackwater vikings invasion III",
+      "date": "2026-11-29",
+      "url": "https://listhammer.info/events/f9bcca4cb06aeed69d",
+      "lists": 3,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "fbb2e50d216dba1335",
+      "name": "Abyss Warzone: Sector One",
+      "date": "2026-11-29",
+      "url": "https://listhammer.info/events/fbb2e50d216dba1335",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "02dfe916627f1e054f",
+      "name": "Spellbound November RTT",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/02dfe916627f1e054f",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "0574bed5ed7672a415",
+      "name": "Forge of Legends 3",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/0574bed5ed7672a415",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "0749027f8e1b66f91b",
+      "name": "Ultimate Bolteure Confrontation UBC",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/0749027f8e1b66f91b",
+      "lists": 5,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "08b674eab334a58352",
+      "name": "Battle Ready Games 40K RTT (November 2026)",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/08b674eab334a58352",
+      "lists": 3,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "0aa9358b879bfa3fa0",
+      "name": "November Monthly RTT",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/0aa9358b879bfa3fa0",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "0ee5761630f6c9a3f8",
+      "name": "Fenris Gaming Hall November 40k RTT",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/0ee5761630f6c9a3f8",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "1410f51c7e0a4c72f5",
+      "name": "TBZ Warhammer 40k RTT - November - 2k points (11/28)",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/1410f51c7e0a4c72f5",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "16c8b9f36a10b40ccc",
+      "name": "Twisted Games November Rtt",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/16c8b9f36a10b40ccc",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "18ea0497e009957380",
+      "name": "The YYC Friendship 40K GT",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/18ea0497e009957380",
+      "lists": 8,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "204b749940f2dc7f8e",
+      "name": "Crashout Games November 40k RTT 2",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/204b749940f2dc7f8e",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "2158ce6e6977e69c70",
+      "name": "Rollaholics November RTT",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/2158ce6e6977e69c70",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "21e813a11f918309fa",
+      "name": "The 3D Shoppe November Warhammer 40K RTT",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/21e813a11f918309fa",
+      "lists": 3,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "25cae4e6049cc63deb",
+      "name": "Relaxed Riot GT 2026",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/25cae4e6049cc63deb",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "262a3ed3e1e800ff82",
+      "name": "Tournoi 40K CASG n°2",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/262a3ed3e1e800ff82",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "2b315b2845b38845ac",
+      "name": "PK_ Turniej Warhammer 40K w ramach Tarnowskie Spotkanie z Fantastyką WIEŻA CIŚNIEŃ",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/2b315b2845b38845ac",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "2c4f764d22cb3238ee",
+      "name": "Versus Warhammer 40K Novembro",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/2c4f764d22cb3238ee",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "2d75c0d7057de9d2ad",
+      "name": "Doug and Dan's November 40K 2k RTT",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/2d75c0d7057de9d2ad",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "2e3777cc32c04bfbe4",
+      "name": "WARHAMMER 40K RTT - BAD MOON RUMBLE - BOROUGH 28TH NOV",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/2e3777cc32c04bfbe4",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "311e9169ef90cff5bf",
+      "name": "261128 포플러스 워해머40K 토너먼트( W. 기어타운 )",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/311e9169ef90cff5bf",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "39436f6df1255d2d1f",
+      "name": "Small Business Saturday Scramble 2",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/39436f6df1255d2d1f",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "3bb93907f109a2070c",
+      "name": "Imperium Talis XV 40K (Ironman)",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/3bb93907f109a2070c",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "41cac5b609474d792c",
+      "name": "\"Dicegiving\", November's RTT at Hobby Forge",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/41cac5b609474d792c",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "44e62149f0944d99b0",
+      "name": "Hydra, November's Nemesis",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/44e62149f0944d99b0",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "47ab3a397a814836a8",
+      "name": "KaRoTa Warhammer 40k",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/47ab3a397a814836a8",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "47cff13e9e76638603",
+      "name": "Corsair RTT 2026 IV",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/47cff13e9e76638603",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "4a20d8073aee248d59",
+      "name": "Warhammer 40k Tournament",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/4a20d8073aee248d59",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "4c4ffd5b68a1bf00b6",
+      "name": "Happy Tanksgiving WH40k RTT",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/4c4ffd5b68a1bf00b6",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "4cd1a1342c35b49f37",
+      "name": "November 2026 40K Tournament",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/4cd1a1342c35b49f37",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "4d1ae3c1d48ec7f9d0",
+      "name": "FWC Warhammer 40000 - n87 - solo 2000 points",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/4d1ae3c1d48ec7f9d0",
+      "lists": 4,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "50f730d36f421bb861",
+      "name": "Ylva 40k RTT #2",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/50f730d36f421bb861",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "50f9505010502a6f97",
+      "name": "Toys For Grots! Charity RTT",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/50f9505010502a6f97",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "5177e8f8f780865987",
+      "name": "Segmentum Pannonia W40k 2000",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/5177e8f8f780865987",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "544301b7cee35f408d",
+      "name": "The Kelpie Cup #10",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/544301b7cee35f408d",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "5849bcd2ae4bceef75",
+      "name": "BDG November RTT",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/5849bcd2ae4bceef75",
+      "lists": 3,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "652ed70f3b84cb2b9b",
+      "name": "Harlequins 40K RTT - November",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/652ed70f3b84cb2b9b",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "68f83a79fe3142e355",
+      "name": "Warhammer 40k Rubikon League listopad 26",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/68f83a79fe3142e355",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "691cb7359dbaa727c2",
+      "name": "BDAWC",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/691cb7359dbaa727c2",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "6b730ed5cf5c220f53",
+      "name": "Listopadowa Zakopianka Warhammer 40K",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/6b730ed5cf5c220f53",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "6c4c8abc60c0307627",
+      "name": "Nar Valley RTT21",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/6c4c8abc60c0307627",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "6f3d3eb90469c6a5c7",
+      "name": "Turkey Weekend Hobbytown RTT",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/6f3d3eb90469c6a5c7",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "709e46ce259e017197",
+      "name": "Cross-Swords War At The Westward XII",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/709e46ce259e017197",
+      "lists": 5,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "71314b70a1d69b071b",
+      "name": "RR Nova-ember Open '26 RTT - Rearguard Renegades",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/71314b70a1d69b071b",
+      "lists": 3,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "7267040f32e5d0436b",
+      "name": "Game Shelf 40k Series",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/7267040f32e5d0436b",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "760fdcc4a4b029a66f",
+      "name": "Vaulthammer 40k RTT Nov 28th",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/760fdcc4a4b029a66f",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "7a875560708920b359",
+      "name": "40K RTT Clovis NM, November 28",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/7a875560708920b359",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "7bc412d5dbea0fa20a",
+      "name": "Surrey Primarchs 2 Day 2000 points GT",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/7bc412d5dbea0fa20a",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "7f5814f60591a0e1f4",
+      "name": "3D3's November RTT",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/7f5814f60591a0e1f4",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "833106ccc7a0b0750e",
+      "name": "Warzone at Sparkeys Gaming",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/833106ccc7a0b0750e",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "8db838ca1065ffe137",
+      "name": "Post Black Friday Black Flag Casual Event",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/8db838ca1065ffe137",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "912c8dbb1c98af4766",
+      "name": "The Kedington Highlander Clash",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/912c8dbb1c98af4766",
+      "lists": 3,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "96d0a98695d80c173b",
+      "name": "Bolters & Biomass November 26",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/96d0a98695d80c173b",
+      "lists": 3,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "998923b49b562bf7b5",
+      "name": "Leoben Kev's Birthday Special 40K Singles 2026 - Alpine Cup",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/998923b49b562bf7b5",
+      "lists": 5,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "9a51b6db242c264bf3",
+      "name": "Warhammer Tournament Shanghai",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/9a51b6db242c264bf3",
+      "lists": 3,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "9b405d1fea3a700a36",
+      "name": "HureDiceWar by La Boîte à Dés",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/9b405d1fea3a700a36",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "9ca8a3d5855bcd8d16",
+      "name": "Bad Wolf Nerd Lair November RTT",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/9ca8a3d5855bcd8d16",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "9ef3b7add9776d3923",
+      "name": "Zwergenfürst Comeback Event",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/9ef3b7add9776d3923",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "a631c4914b700ae5b6",
+      "name": "The Battle Barn Brawl - Havant",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/a631c4914b700ae5b6",
+      "lists": 3,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "aaa9a7eb535ad489da",
+      "name": "12. Grimdark Gaudi",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/aaa9a7eb535ad489da",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "abefcdae2beed99f1d",
+      "name": "12th annual Perth GT - Obsec",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/abefcdae2beed99f1d",
+      "lists": 3,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "acda8e7f600d43d973",
+      "name": "3. TAKTIKUM - 40k 2000 Punkte Turnier - Schweizer System",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/acda8e7f600d43d973",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "b0119dba24b4bfeab1",
+      "name": "Outland RTT",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/b0119dba24b4bfeab1",
+      "lists": 3,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "b304905d9b67488e93",
+      "name": "MtG Osan Tabletop presents the \"NOVEMBER\" 40k RTT",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/b304905d9b67488e93",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "b43eb90d5f142f86fc",
+      "name": "CW 40k RTT 3",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/b43eb90d5f142f86fc",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "b81928718c0ebd8b5e",
+      "name": "Midgard Gaming Fall 2026 2k Tournament #2",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/b81928718c0ebd8b5e",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "b8643fff494e06d7e1",
+      "name": "ETB Oakville Tournament Series: Warhammer 40k (November 2026)",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/b8643fff494e06d7e1",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "c0d41d2667c4cc4c59",
+      "name": "WARPStorm 2026 - 40k GT",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/c0d41d2667c4cc4c59",
+      "lists": 3,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "c9edfa6d2bab830672",
+      "name": "Winter is coming",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/c9edfa6d2bab830672",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "ccd5a989f9a4a27cf8",
+      "name": "Back To Games - November 2K",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/ccd5a989f9a4a27cf8",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "d6f0bc0f0c4e9f1d15",
+      "name": "Hobby Henchmen Nov GT",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/d6f0bc0f0c4e9f1d15",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "da33f21b10b8eb668d",
+      "name": "IS 40K BATTLEREADY FRIENDLY?",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/da33f21b10b8eb668d",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "dab19bd2868901cd2f",
+      "name": "40k RTT - The Trading Gallery",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/dab19bd2868901cd2f",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "dafe05d06ad458d165",
+      "name": "Eldritch Open - 40k",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/dafe05d06ad458d165",
+      "lists": 4,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "dc10900c5002859d1c",
+      "name": "Breakfast Brawl!",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/dc10900c5002859d1c",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "ddaf18b476ad43ae75",
+      "name": "Legion GT",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/ddaf18b476ad43ae75",
+      "lists": 6,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "dde6a1520da2f011c7",
+      "name": "Epicarium 2026 November - WH40K",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/dde6a1520da2f011c7",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "e01e1963f505c5bc1e",
+      "name": "Commader Farsight's Christmas 2026",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/e01e1963f505c5bc1e",
+      "lists": 6,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "e151576eabba497487",
+      "name": "Heiner Cup #11",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/e151576eabba497487",
+      "lists": 3,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "e2ccc60ce7ad158825",
+      "name": "Sanctum November RTT",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/e2ccc60ce7ad158825",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "e358476cbb99b7b8d5",
+      "name": "True North RTT - 28th November 2026",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/e358476cbb99b7b8d5",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "e3f7f10317039cd36e",
+      "name": "Siege of Stirling RTT",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/e3f7f10317039cd36e",
+      "lists": 5,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "e6f126eff93800da41",
+      "name": "Hemel Hammer 2026",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/e6f126eff93800da41",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "e901e44b5156b848c2",
+      "name": "Khornucopia GT presented by Alternate Universes",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/e901e44b5156b848c2",
+      "lists": 6,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "e92cbc2db4ff0f0313",
+      "name": "Blood & Bolter II",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/e92cbc2db4ff0f0313",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "ed572abb99a4aa4429",
+      "name": "Flamey's Overwhelming Force",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/ed572abb99a4aa4429",
+      "lists": 3,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "ed8ecce625d1819223",
+      "name": "WARHAMMER 40K RTT - ARMAGEDDON SLOW GROW - HOLLOWAY 28TH NOV",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/ed8ecce625d1819223",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "ef834652bbda01fc2b",
+      "name": "Space Potato Tournament Vol. 2",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/ef834652bbda01fc2b",
+      "lists": 3,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "f09cedeb249e83d5b0",
+      "name": "Bat City G&C November RTT",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/f09cedeb249e83d5b0",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "f0cd9657a91699ae1d",
+      "name": "WineHammer III",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/f0cd9657a91699ae1d",
+      "lists": 4,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "f20b401f1da8e56e13",
+      "name": "One Thicc Grand Tournament at The Fraser Lions Club November",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/f20b401f1da8e56e13",
+      "lists": 4,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "f4349954ed258db7bb",
+      "name": "40k RTT November of Nids Part 2",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/f4349954ed258db7bb",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "f60f30e4c387fc21e1",
+      "name": "November New World RTT",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/f60f30e4c387fc21e1",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "f7255f5c69d2c08052",
+      "name": "V/26 torneo 40k Tech&Games",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/f7255f5c69d2c08052",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "f8b333ec0cc1e82d25",
+      "name": "HWP November Grain of Salt",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/f8b333ec0cc1e82d25",
+      "lists": 3,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "f915a8e9537c69b9aa",
+      "name": "Battlefront 2026",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/f915a8e9537c69b9aa",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "fc704f4f00209ae37d",
+      "name": "Tier 1 11/28 ITC",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/fc704f4f00209ae37d",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "fd190dc8f53950a9fd",
+      "name": "56. Games Island - Lord General of Warhammer 40k",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/fd190dc8f53950a9fd",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "06f14179c2fdbecf88",
+      "name": "RAF 40k Event 2026",
+      "date": "2026-11-27",
+      "url": "https://listhammer.info/events/06f14179c2fdbecf88",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "4ee3c1cb30ffc98f45",
+      "name": "Bundy GT - The Great Bash!",
+      "date": "2026-11-27",
+      "url": "https://listhammer.info/events/4ee3c1cb30ffc98f45",
+      "lists": 4,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "50b6d7ce2604fab769",
+      "name": "Turniej Warhammer 40k Szczecin",
+      "date": "2026-11-27",
+      "url": "https://listhammer.info/events/50b6d7ce2604fab769",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "7608079cf32e4e2d65",
+      "name": "Finales circuito TableTop",
+      "date": "2026-11-27",
+      "url": "https://listhammer.info/events/7608079cf32e4e2d65",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "76f69bced778111466",
+      "name": "[GLIWICE] Turniej Warhammer 40 000 Troll's Cave v.65 2k",
+      "date": "2026-11-27",
+      "url": "https://listhammer.info/events/76f69bced778111466",
+      "lists": 2,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "8091ce9f686a697950",
+      "name": "62# Walki o Pustkowia Chaosu! 2000 pkt",
+      "date": "2026-11-27",
+      "url": "https://listhammer.info/events/8091ce9f686a697950",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "8bda5d2ad32fe8885c",
+      "name": "HEROCON 2026",
+      "date": "2026-11-27",
+      "url": "https://listhammer.info/events/8bda5d2ad32fe8885c",
+      "lists": 6,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "8f5dba7ffa86fe1105",
+      "name": "Turniej urodzinowy",
+      "date": "2026-11-27",
+      "url": "https://listhammer.info/events/8f5dba7ffa86fe1105",
+      "lists": 1,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "9e865654e426ec9bbb",
+      "name": "SA40k Circuit Dragons Lair GT - Commissar Cup 2026",
+      "date": "2026-11-27",
+      "url": "https://listhammer.info/events/9e865654e426ec9bbb",
+      "lists": 4,
+      "file": "lists-2026-11.json"
+    },
+    {
+      "slug": "b6e6c262ffd344e1e9",
+      "name": "Tuesday Champions 24th Of November",
+      "date": "2026-11-24",
+      "url": "https://listhammer.info/events/b6e6c262ffd344e1e9",
+      "lists": 3,
+      "file": "lists-2026-11.json"
+    },
     {
       "slug": "01234f604b1eb90a78",
       "name": "LBK Tour 22/11",
@@ -509,7 +1645,7 @@
       "name": "The Standoff 2026",
       "date": "2026-11-21",
       "url": "https://listhammer.info/events/1415d92f1e5857f7ac",
-      "lists": 12,
+      "lists": 15,
       "file": "lists-2026-11.json"
     },
     {
@@ -573,7 +1709,7 @@
       "name": "Art of War UK Winter GT",
       "date": "2026-11-21",
       "url": "https://listhammer.info/events/21b1cfb27c87387d55",
-      "lists": 10,
+      "lists": 12,
       "file": "lists-2026-11.json"
     },
     {
@@ -861,7 +1997,7 @@
       "name": "RenegadeOpen2026 - 40K GT",
       "date": "2026-11-21",
       "url": "https://listhammer.info/events/5c3190e4d790e3810a",
-      "lists": 14,
+      "lists": 16,
       "file": "lists-2026-11.json"
     },
     {
@@ -957,7 +2093,7 @@
       "name": "Fantasia Fanatic L 40k",
       "date": "2026-11-21",
       "url": "https://listhammer.info/events/732b373082c4b8d29e",
-      "lists": 24,
+      "lists": 29,
       "file": "lists-2026-11.json"
     },
     {
@@ -1205,7 +2341,7 @@
       "name": "Broadsword Wargaming 40K Seasonal Major X",
       "date": "2026-11-21",
       "url": "https://listhammer.info/events/b233c417a6384628fe",
-      "lists": 15,
+      "lists": 18,
       "file": "lists-2026-11.json"
     },
     {
@@ -1661,7 +2797,7 @@
       "name": "Warhammer 40,000 Grand Tournament: Warhammer Open Atlanta",
       "date": "2026-11-20",
       "url": "https://listhammer.info/events/7b378c80d0b5063bb1",
-      "lists": 1,
+      "lists": 8,
       "file": "lists-2026-11.json"
     },
     {
@@ -1725,7 +2861,7 @@
       "name": "Canes Belli War",
       "date": "2026-11-20",
       "url": "https://listhammer.info/events/e94f2c398dd2a93118",
-      "lists": 10,
+      "lists": 13,
       "file": "lists-2026-11.json"
     },
     {
@@ -2061,7 +3197,7 @@
       "name": "STC 40K GT - November 2026",
       "date": "2026-11-14",
       "url": "https://listhammer.info/events/0a64f8b136dcdc4a40",
-      "lists": 6,
+      "lists": 1,
       "file": "lists-2026-11.json"
     },
     {
@@ -2173,7 +3309,7 @@
       "name": "40k 2k ITC/UKTC Singles Two Day 14th-15th Nov",
       "date": "2026-11-14",
       "url": "https://listhammer.info/events/249c98b893364636ea",
-      "lists": 4,
+      "lists": 1,
       "file": "lists-2026-11.json"
     },
     {
@@ -2413,7 +3549,7 @@
       "name": "Evry Figz 2026",
       "date": "2026-11-14",
       "url": "https://listhammer.info/events/57bc5d97519ad9fbce",
-      "lists": 4,
+      "lists": 1,
       "file": "lists-2026-11.json"
     },
     {
@@ -2437,7 +3573,7 @@
       "name": "Trinity Hobby - GT 11th 2000pts 40k Tournament - Nov 14th",
       "date": "2026-11-14",
       "url": "https://listhammer.info/events/592eaf24b9b50c9e4d",
-      "lists": 7,
+      "lists": 1,
       "file": "lists-2026-11.json"
     },
     {
@@ -2493,7 +3629,7 @@
       "name": "40.Grotkicken",
       "date": "2026-11-14",
       "url": "https://listhammer.info/events/71ab2cf8b86bc5a733",
-      "lists": 5,
+      "lists": 1,
       "file": "lists-2026-11.json"
     },
     {
@@ -2509,7 +3645,7 @@
       "name": "OFF THE RAILS 40K GT presented by Kootenay Komanders",
       "date": "2026-11-14",
       "url": "https://listhammer.info/events/74645540ad63a57f76",
-      "lists": 4,
+      "lists": 1,
       "file": "lists-2026-11.json"
     },
     {
@@ -2525,7 +3661,7 @@
       "name": "BCG Invasion of the South GT",
       "date": "2026-11-14",
       "url": "https://listhammer.info/events/7ab7463fcc4dc8f55c",
-      "lists": 4,
+      "lists": 1,
       "file": "lists-2026-11.json"
     },
     {
@@ -2581,7 +3717,7 @@
       "name": "Forgeyk 2026",
       "date": "2026-11-14",
       "url": "https://listhammer.info/events/85752f4c146021080e",
-      "lists": 5,
+      "lists": 1,
       "file": "lists-2026-11.json"
     },
     {
@@ -2701,7 +3837,7 @@
       "name": "BOLTERCON 2026: Warhammer 40k GT",
       "date": "2026-11-14",
       "url": "https://listhammer.info/events/9c2d8130091b3e58e0",
-      "lists": 6,
+      "lists": 1,
       "file": "lists-2026-11.json"
     },
     {
@@ -2909,7 +4045,7 @@
       "name": "GT Terra'n'dins 2026",
       "date": "2026-11-14",
       "url": "https://listhammer.info/events/c4ff9c62d4e668d33a",
-      "lists": 6,
+      "lists": 2,
       "file": "lists-2026-11.json"
     },
     {
@@ -2949,7 +4085,7 @@
       "name": "Marcus Miniatures 40K Golden Rumble (Event 4)",
       "date": "2026-11-14",
       "url": "https://listhammer.info/events/d30934874cd8df326f",
-      "lists": 4,
+      "lists": 1,
       "file": "lists-2026-11.json"
     },
     {
@@ -2965,7 +4101,7 @@
       "name": "KnightFall: The Tracy Crusade GT",
       "date": "2026-11-14",
       "url": "https://listhammer.info/events/d68ef12ce9693c270c",
-      "lists": 5,
+      "lists": 1,
       "file": "lists-2026-11.json"
     },
     {
@@ -3045,7 +4181,7 @@
       "name": "Caledonian Carnage Autumn GT",
       "date": "2026-11-14",
       "url": "https://listhammer.info/events/e6ae6aac880850991f",
-      "lists": 4,
+      "lists": 1,
       "file": "lists-2026-11.json"
     },
     {
@@ -3221,7 +4357,7 @@
       "name": "Bam's Birthday Bash GT",
       "date": "2026-11-14",
       "url": "https://listhammer.info/events/fe4b6abd0f5f7d6563",
-      "lists": 6,
+      "lists": 2,
       "file": "lists-2026-11.json"
     },
     {
@@ -3237,7 +4373,7 @@
       "name": "Orbital Thunder: Operation Dawnhammer - Good Games 40k GT",
       "date": "2026-11-13",
       "url": "https://listhammer.info/events/019ed3706a61b63e2c",
-      "lists": 6,
+      "lists": 1,
       "file": "lists-2026-11.json"
     },
     {
@@ -3253,7 +4389,7 @@
       "name": "ConQuest Auto 2026",
       "date": "2026-11-13",
       "url": "https://listhammer.info/events/7fe3efa2eba02ca731",
-      "lists": 4,
+      "lists": 1,
       "file": "lists-2026-11.json"
     },
     {
@@ -3285,7 +4421,7 @@
       "name": "Gonghammer 2026",
       "date": "2026-11-13",
       "url": "https://listhammer.info/events/c49850b7596018c4df",
-      "lists": 6,
+      "lists": 2,
       "file": "lists-2026-11.json"
     },
     {
@@ -27085,8 +28221,8 @@
     {
       "name": "results-2026-11.json",
       "month": "2026-11",
-      "events": 594,
-      "players": 12248
+      "events": 736,
+      "players": 14808
     },
     {
       "name": "results-2026-10.json",
@@ -27117,6 +28253,20 @@
       "month": "2026-06",
       "events": 19,
       "players": 648
+    }
+  ],
+  "games": [
+    {
+      "name": "games-2026-11.json",
+      "month": "2026-11",
+      "events": 90,
+      "games": 10002
+    },
+    {
+      "name": "games-2026-10.json",
+      "month": "2026-10",
+      "events": 31,
+      "games": 3104
     }
   ]
 }
