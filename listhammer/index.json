@@ -1,7 +1,7 @@
 {
   "format": "grimstat-corpus",
   "version": 1,
-  "generatedAt": "2026-12-02T23:58:00.848Z",
+  "generatedAt": "2026-12-04T06:37:08.509Z",
   "source": {
     "id": "listhammer",
     "name": "Listhammer",
@@ -28265,8 +28265,14 @@
     {
       "name": "games-2026-10.json",
       "month": "2026-10",
-      "events": 31,
-      "games": 3104
+      "events": 111,
+      "games": 13120
+    },
+    {
+      "name": "games-2026-09.json",
+      "month": "2026-09",
+      "events": 14,
+      "games": 1537
     }
   ]
 }
