@@ -1,7 +1,7 @@
 {
   "format": "grimstat-event-results",
   "version": 1,
-  "generatedAt": "2026-12-02T23:58:00.607Z",
+  "generatedAt": "2026-12-07T16:30:15.698Z",
   "events": [
     {
       "slug": "14c0ce53532bd07c0d",
@@ -14685,6 +14685,126 @@
       ]
     },
     {
+      "slug": "972f8b91d42b3e60ba",
+      "name": "🔥Napalm Hobbies - FROST FIRE 3 GT - 40K - ITC - ETC",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/972f8b91d42b3e60ba",
+      "rounds": 5,
+      "players": 11,
+      "rtt": true,
+      "standings": [
+        {
+          "faction": "Space Marines (Astartes)",
+          "detachments": [
+            "Medusa's Wrath",
+            "Phobos Shadow Force"
+          ],
+          "disposition": "Purge the Foe",
+          "wins": 5,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "faction": "Space Marines (Astartes)",
+          "detachments": [
+            "Terminator Storm Force",
+            "Deathwatch Support",
+            "Assault Brethren"
+          ],
+          "disposition": "Take and Hold",
+          "wins": 4,
+          "losses": 1,
+          "draws": 0
+        },
+        {
+          "faction": "Adepta Sororitas",
+          "detachments": [
+            "Chorus of Condemnation",
+            "Champions of Faith"
+          ],
+          "disposition": "Reconnaissance",
+          "wins": 3,
+          "losses": 1,
+          "draws": 1
+        },
+        {
+          "faction": "Chaos Space Marines",
+          "detachments": [
+            "Renegade Raiders"
+          ],
+          "disposition": "Reconnaissance",
+          "wins": 3,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "faction": "Death Guard",
+          "detachments": [],
+          "disposition": "Priority Assets",
+          "wins": 2,
+          "losses": 2,
+          "draws": 1
+        },
+        {
+          "faction": "Orks",
+          "detachments": [],
+          "disposition": "Priority Assets",
+          "wins": 2,
+          "losses": 3,
+          "draws": 0
+        },
+        {
+          "faction": "Chaos Space Marines",
+          "detachments": [],
+          "disposition": "Take and Hold",
+          "wins": 1,
+          "losses": 4,
+          "draws": 0
+        },
+        {
+          "faction": "World Eaters",
+          "detachments": [
+            "Goretrack Onslaught",
+            "Vessels of Wrath"
+          ],
+          "disposition": "Priority Assets",
+          "wins": 1,
+          "losses": 2,
+          "draws": 0,
+          "dropped": true
+        },
+        {
+          "faction": "Chaos Knights",
+          "detachments": [
+            "Lords of Dread",
+            "Hunting Warpack"
+          ],
+          "disposition": "Take and Hold",
+          "wins": 1,
+          "losses": 4,
+          "draws": 0
+        },
+        {
+          "faction": "Chaos Space Marines",
+          "detachments": [],
+          "disposition": "Take and Hold",
+          "wins": 0,
+          "losses": 5,
+          "draws": 0
+        },
+        {
+          "faction": "Chaos Daemons",
+          "detachments": [
+            "Daemonic Incursion"
+          ],
+          "disposition": "Disruption",
+          "wins": 0,
+          "losses": 5,
+          "draws": 0
+        }
+      ]
+    },
+    {
       "slug": "998923b49b562bf7b5",
       "name": "Leoben Kev's Birthday Special 40K Singles 2026 - Alpine Cup",
       "date": "2026-11-28",
@@ -22269,6 +22389,113 @@
           "wins": 0,
           "losses": 2,
           "draws": 1
+        }
+      ]
+    },
+    {
+      "slug": "eda28e869f8627baa6",
+      "name": "WGS| Warhammer 40,000 GT SAT 28TH & SUN 29TH NOVEMBER",
+      "date": "2026-11-28",
+      "url": "https://listhammer.info/events/eda28e869f8627baa6",
+      "rounds": 5,
+      "players": 10,
+      "rtt": true,
+      "standings": [
+        {
+          "faction": "Adeptus Custodes",
+          "detachments": [
+            "Lions of the Emperor",
+            "Solar Watch",
+            "Auric Champions"
+          ],
+          "disposition": "Purge the Foe",
+          "wins": 5,
+          "losses": 0,
+          "draws": 0
+        },
+        {
+          "faction": "Dark Angels",
+          "detachments": [
+            "Stormlance Task Force",
+            "Assault Brethren",
+            "Darkflight Pursuit"
+          ],
+          "disposition": "Take and Hold",
+          "wins": 3,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "faction": "Adeptus Custodes",
+          "detachments": [
+            "Emperor's Chosen",
+            "Might of the Moritoi",
+            "Lions of the Emperor"
+          ],
+          "disposition": "Take and Hold",
+          "wins": 3,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "faction": "Necrons",
+          "detachments": [
+            "Awakened Dynasty"
+          ],
+          "disposition": "Take and Hold",
+          "wins": 3,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "faction": "Space Marines (Astartes)",
+          "detachments": [],
+          "disposition": "Purge the Foe",
+          "wins": 3,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "faction": "T'au Empire",
+          "detachments": [],
+          "disposition": "Priority Assets",
+          "wins": 3,
+          "losses": 2,
+          "draws": 0
+        },
+        {
+          "faction": "Dark Angels",
+          "detachments": [],
+          "disposition": "Take and Hold",
+          "wins": 1,
+          "losses": 4,
+          "draws": 0
+        },
+        {
+          "faction": "Emperor's Children",
+          "detachments": [],
+          "disposition": "Purge the Foe",
+          "wins": 1,
+          "losses": 4,
+          "draws": 0
+        },
+        {
+          "faction": "World Eaters",
+          "detachments": [],
+          "disposition": "Purge the Foe",
+          "wins": 0,
+          "losses": 2,
+          "draws": 0,
+          "dropped": true
+        },
+        {
+          "faction": "Drukhari",
+          "detachments": [],
+          "disposition": "Priority Assets",
+          "wins": 0,
+          "losses": 2,
+          "draws": 0,
+          "dropped": true
         }
       ]
     },
