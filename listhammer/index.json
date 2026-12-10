@@ -1,7 +1,7 @@
 {
   "format": "grimstat-corpus",
   "version": 1,
-  "generatedAt": "2026-12-07T16:30:15.972Z",
+  "generatedAt": "2026-12-10T20:05:17.111Z",
   "source": {
     "id": "listhammer",
     "name": "Listhammer",
@@ -13,8 +13,8 @@
     {
       "name": "lists-2026-12.json",
       "month": "2026-12",
-      "lists": 355,
-      "tournaments": 140
+      "lists": 360,
+      "tournaments": 143
     },
     {
       "name": "lists-2026-11.json",
@@ -567,6 +567,14 @@
       "file": "lists-2026-12.json"
     },
     {
+      "slug": "606e574034923be531",
+      "name": "Green Dragon Exterminatus RTT",
+      "date": "2026-12-05",
+      "url": "https://listhammer.info/events/606e574034923be531",
+      "lists": 1,
+      "file": "lists-2026-12.json"
+    },
+    {
       "slug": "60bf8a9d2c07933fe5",
       "name": "Gifu Warhammer Meetup 40K #02",
       "date": "2026-12-05",
@@ -903,6 +911,14 @@
       "file": "lists-2026-12.json"
     },
     {
+      "slug": "c81e578a7801a3cf8c",
+      "name": "\"Во все тяжкие\" 2026",
+      "date": "2026-12-05",
+      "url": "https://listhammer.info/events/c81e578a7801a3cf8c",
+      "lists": 2,
+      "file": "lists-2026-12.json"
+    },
+    {
       "slug": "c86b774af316023c2c",
       "name": "Hartland Gaming RTT",
       "date": "2026-12-05",
@@ -1172,6 +1188,14 @@
       "date": "2026-12-04",
       "url": "https://listhammer.info/events/e3b0bfe24988751fb8",
       "lists": 1,
+      "file": "lists-2026-12.json"
+    },
+    {
+      "slug": "95ce74e35a8b09d7aa",
+      "name": "Warhammer 40,000 - 2026 World Championships of Warhammer",
+      "date": "2026-12-03",
+      "url": "https://listhammer.info/events/95ce74e35a8b09d7aa",
+      "lists": 2,
       "file": "lists-2026-12.json"
     },
     {
@@ -29363,8 +29387,8 @@
     {
       "name": "results-2026-12.json",
       "month": "2026-12",
-      "events": 140,
-      "players": 2687
+      "events": 143,
+      "players": 3715
     },
     {
       "name": "results-2026-11.json",
@@ -29407,8 +29431,8 @@
     {
       "name": "games-2026-12.json",
       "month": "2026-12",
-      "events": 12,
-      "games": 1150
+      "events": 13,
+      "games": 5090
     },
     {
       "name": "games-2026-11.json",
